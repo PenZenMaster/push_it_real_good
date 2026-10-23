@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"E:\\\\projects\\\\push_it_real_good\" -File)",
+      "Bash(Select-Object Name)",
+      "PowerShell(Get-ChildItem -Path \"E:\\\\projects\\\\push_it_real_good\" -Directory | Where-Object { $_.Name -ne 'venv' -and $_.Name -ne '.git' } | Select-Object Name)",
+      "PowerShell(ls \"E:\\\\projects\\\\push_it_real_good\" | Where-Object { $_.Name -ne 'venv' -and $_.Name -ne '.git' })",
+      "PowerShell(& \"E:\\\\projects\\\\push_it_real_good\\\\venv\\\\Scripts\\\\python.exe\" --version)",
+      "PowerShell(New-Item *)",
+      "PowerShell(& \"E:\\\\projects\\\\push_it_real_good\\\\venv\\\\Scripts\\\\python.exe\" -c \"import sys; print\\(sys.version\\)\")",
+      "PowerShell(Get-Command *)",
+      "PowerShell(python --version)",
+      "PowerShell(& \"E:\\\\projects\\\\push_it_real_good\\\\venv\\\\Scripts\\\\pip.exe\" --version 2>&1)",
+      "PowerShell(pip *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Python313\\\\python.exe\" -m pip --version)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Python313\\\\python.exe\" -m venv \"E:\\\\projects\\\\push_it_real_good\\\\venv\" 2>&1)",
+      "Bash(e:\\\\projects\\\\push_it_real_good\\\\venv\\\\Scripts\\\\activate.bat)",
+      "PowerShell(e:\\\\projects\\\\push_it_real_good\\\\venv\\\\Scripts\\\\python.exe --version; e:\\\\projects\\\\push_it_real_good\\\\venv\\\\Scripts\\\\python.exe -m pip list --format=columns 2>&1)",
+      "PowerShell($bytes = [System.IO.File]::ReadAllBytes\\(\"E:\\\\projects\\\\push_it_real_good\\\\requirements.txt\"\\); \"First 4 bytes: $\\($bytes[0..3] -join ', '\\)\")",
+      "PowerShell($content = [System.IO.File]::ReadAllText\\(\"E:\\\\projects\\\\push_it_real_good\\\\requirements.txt\", [System.Text.Encoding]::Unicode\\); [System.IO.File]::WriteAllText\\(\"E:\\\\projects\\\\push_it_real_good\\\\requirements.txt\", $content, [System.Text.Encoding]::UTF8\\); Write-Host \"requirements.txt re-encoded to UTF-8\"; Get-Content \"E:\\\\projects\\\\push_it_real_good\\\\requirements.txt\")",
+      "PowerShell(e:\\\\projects\\\\push_it_real_good\\\\venv\\\\Scripts\\\\python.exe -m pip list --format=columns 2>&1)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
