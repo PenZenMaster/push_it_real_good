@@ -145,3 +145,13 @@ logs/
 # Local config secrets (if any)
 config.json
 *.secret.json
+
+# Site credentials and client content (never commit)
+config.json
+configs/*
+!configs/*.example.json
+content/
+posts.json
+push_it_content/
+# Claude Code local overrides (machine-specific)
+.claude/settings.local.json

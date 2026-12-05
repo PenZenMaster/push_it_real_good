@@ -1,0 +1,7 @@
+{
+  "wp_url": "https://example.com",
+  "username": "wordpress-username",
+  "app_password": "xxxx xxxx xxxx xxxx xxxx xxxx",
+  "category_ids": [1],
+  "featured_image_url": ""
+}
